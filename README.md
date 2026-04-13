@@ -11,7 +11,7 @@ This repository contains the source code for my Senior Capstone Project: **A Rea
 The primary goal of this project is to overcome the limitations of traditional, static blacklist-based security systems by utilizing Machine Learning to analyze and predict the legitimacy of a URL in real-time. By transitioning from a static 30-feature dataset to a highly optimized 10-feature real-time extraction engine, the system successfully bridges the gap between theoretical accuracy and practical, real-world deployment.
 
 ## ✨ Key Features
-* **Advanced Machine Learning Engine:** Utilizes the **XGBoost Classifier**, optimized via `GridSearchCV`, achieving a high test accuracy of **~97%**.
+* **Advanced Machine Learning Engine:** Utilizes the **XGBoost Classifier**, optimized via `GridSearchCV`, achieving a high test accuracy of **~75%**.
 * **Dynamic Feature Extraction:** Moves beyond static string analysis by integrating the `python-whois` library to fetch real-time network data (DNS Record Validity and Domain Age).
 * **Engineering Optimization:** Reduced a heavy 30-feature offline dataset down to **10 critical features** (8 static + 2 dynamic) to enable lightning-fast live URL predictions without sacrificing accuracy.
 * **Interactive Dashboard:** Features a clean, responsive, and user-friendly web interface built with **Streamlit**.
