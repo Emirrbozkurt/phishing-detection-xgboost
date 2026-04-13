@@ -29,8 +29,8 @@ Ensure you have Python 3.8+ installed on your machine.
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/your-username/real-time-phishing-detector.git](https://github.com/your-username/real-time-phishing-detector.git)
-cd real-time-phishing-detector
+git clone [https://github.com/Emirrbozkurt/phishing-detection-xgboost.git](https://github.com/Emirrbozkurt/phishing-detection-xgboost.git)
+cd phishing-detection-xgboost
 2. Install Dependencies
 It is recommended to use a virtual environment. Install the required libraries:
 
@@ -53,7 +53,7 @@ The application will open automatically in your default web browser at http://lo
 
 📁 Project Structure
 Plaintext
-real-time-phishing-detector/
+phishing-detection-xgboost/
 │
 ├── data/
 │   └── phishing.csv                     # The raw dataset
